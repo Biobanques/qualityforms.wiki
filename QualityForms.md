@@ -22,13 +22,13 @@ _At this step, if some errors occurs during composer update, please try to adjus
 It will ask you a series of questions to set database connexion.
 - Apache configuration : In order to allow url rewrtiting, you'll need to add the following code in your Apache sites configuration files :      
 `<Directory "/you/project/path/web">
- <IfModule mod_rewrite.c>  
-            Options -MultiViews   
-            RewriteEngine On    
-            RewriteCond %{REQUEST_FILENAME} !-f    
-            RewriteRule ^(.*)$ app_dev.php [QSA,L]    
-        </IfModule>    
-</Directory>`
+ <IfModule mod_rewrite.c>`  
+            `Options -MultiViews`   
+            `RewriteEngine On`    
+            `RewriteCond %{REQUEST_FILENAME} !-f`    
+            `RewriteRule ^(.*)$ app_dev.php [QSA,L]`    
+        `</IfModule>`    
+`</Directory>`
 
 
 
